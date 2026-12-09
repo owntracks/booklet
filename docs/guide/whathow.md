@@ -38,7 +38,7 @@ Instead of using MQTT, you can configure the apps to use HTTP, whereupon they th
 
 The broker receives the data, and then? Well, it can re-distribute it, at your wish. What this basically means is it can forward your location to a friend, [to a program](clients.md) which stores your location in, say, a database, etc. There are plenty of things you can do, and we'll show you some of them later.
 
-The important message here, and we can't repeat this often enough: OwnTracks is designed in such a way as that you can chose what you do with your data. It's *yours*.
+The important message here, and we can't repeat this often enough: OwnTracks is designed in such a way as that you can choose what you do with your data. It's *yours*.
 
 Before installing one of our apps on your smartphone, you need some place the app will actually connect to. We'll try to [get you started quickly](quicksetup.md).
 
